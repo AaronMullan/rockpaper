@@ -4,8 +4,8 @@
 
 ### [Play it live: aaronmullan.github.io/rockpaper](https://aaronmullan.github.io/rockpaper/) (sound up!)
 
-<!-- TODO(Aaron): add a screenshot or GIF of the game, e.g. docs/screenshot.png, and embed it here:
-![Godzilla Paper Scissors](docs/screenshot.png) -->
+<img width="831" height="755" alt="Screenshot 2026-12-02 at 3 09 49 PM" src="https://github.com/user-attachments/assets/a1f47cc4-b3d5-40d8-83ce-974d5450cde6" />
+
 
 ## About
 
